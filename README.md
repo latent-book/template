@@ -1,4 +1,4 @@
-# Write a Latent Book · 잠재적 책 쓰기
+# Write a Latent Book · 모래의 책 쓰기
 
 Start by reading [The Waiting Room](read.en.md) in your usual AI chat. Copy the whole file. [한국어로 읽기](read.md)
 
@@ -8,9 +8,11 @@ Start by reading [The Waiting Room](read.en.md) in your usual AI chat. Copy the 
 4. With the specification checkout next to this project, run these commands inside this project.
 
 ```sh
-python3 -m pip install "jsonschema>=4.18,<5"
-python3 ../specification/validate.py book.json
-python3 sync.py
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install "jsonschema>=4.18,<5"
+python ../specification/validate.py book.json
+python sync.py
 ```
 
 5. Read the generated prompts in separate conversations. Compare the evidence for every test. Save the source and both prompts in a commit. Cite the permanent commit URL.
